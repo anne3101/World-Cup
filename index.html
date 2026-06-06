@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Cup Match Bets</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-hero">
+      <img src="assets/football-pitch-hero.png" alt="" class="hero-image" />
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Private pool</p>
+          <h1>World Cup Match Bets</h1>
+        </div>
+        <section class="scoreboard" aria-label="Leaderboard">
+          <div class="score-box">
+            <span id="leader-name-a">Me</span>
+            <strong id="leader-score-a">0</strong>
+          </div>
+          <div class="score-box">
+            <span id="leader-name-b">Partner</span>
+            <strong id="leader-score-b">0</strong>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="toolbar" aria-label="Pool controls">
+        <form id="players-form" class="players-form">
+          <label>
+            Player 1
+            <input id="player-a" type="text" maxlength="24" required />
+          </label>
+          <label>
+            Player 2
+            <input id="player-b" type="text" maxlength="24" required />
+          </label>
+          <button type="submit">Save Names</button>
+        </form>
+
+        <div class="data-actions">
+          <button id="reload-data" type="button">Reload Data</button>
+          <button id="export-data" type="button">Export</button>
+          <label class="file-button">
+            Import
+            <input id="import-data" type="file" accept="application/json" />
+          </label>
+          <button id="reset-demo" type="button">Reset Pool</button>
+        </div>
+      </section>
+
+      <section class="summary-strip" aria-label="Pool summary">
+        <div>
+          <span>Matches</span>
+          <strong id="summary-matches">0</strong>
+        </div>
+        <div>
+          <span>Completed</span>
+          <strong id="summary-completed">0</strong>
+        </div>
+        <div>
+          <span>Leader</span>
+          <strong id="summary-leader">Tied</strong>
+        </div>
+      </section>
+
+      <section aria-labelledby="matches-title">
+        <div class="section-heading">
+          <h2 id="matches-title">Matches</h2>
+          <div class="state-lines">
+            <p id="save-state">Saved locally</p>
+            <p id="sync-state">Data: local seed / Last sync: Never</p>
+          </div>
+        </div>
+        <div id="match-list" class="match-list"></div>
+      </section>
+    </main>
+
+    <template id="match-card-template">
+      <article class="match-card">
+        <div class="match-card-header">
+          <div>
+            <p class="match-meta"></p>
+            <h3></h3>
+            <p class="match-detail"></p>
+          </div>
+          <span class="delete-match" aria-label="Match status">scheduled</span>
+        </div>
+
+        <div class="result-row">
+          <span>Result</span>
+          <label>
+            <span class="sr-only">Home result</span>
+            <input class="result-home" type="number" min="0" max="30" inputmode="numeric" />
+          </label>
+          <span class="dash">-</span>
+          <label>
+            <span class="sr-only">Away result</span>
+            <input class="result-away" type="number" min="0" max="30" inputmode="numeric" />
+          </label>
+        </div>
+
+        <div class="prediction-grid"></div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

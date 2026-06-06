@@ -1,0 +1,9 @@
+{
+  "name": "world-cup-match-bets",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "sync:fixtures": "node scripts/sync-fixtures.js",
+    "generate:fixtures": "node scripts/generate-fixtures-from-html.js"
+  }
+}

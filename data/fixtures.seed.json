@@ -1,0 +1,2503 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-06-06T12:42:25.848Z",
+  "source": "https://worldcupstats.football/schedule/",
+  "fixtures": [
+    {
+      "id": "wc2026-001",
+      "matchNumber": 1,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "A",
+      "kickoffUtc": "2026-06-11T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Mexico"
+      },
+      "away": {
+        "type": "team",
+        "name": "South Africa"
+      },
+      "venue": "Estadio Azteca",
+      "city": "Mexico City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-002",
+      "matchNumber": 2,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "A",
+      "kickoffUtc": "2026-06-12T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "South Korea"
+      },
+      "away": {
+        "type": "team",
+        "name": "Czech Republic"
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-003",
+      "matchNumber": 3,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "A",
+      "kickoffUtc": "2026-06-18T16:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "South Africa"
+      },
+      "away": {
+        "type": "team",
+        "name": "Czech Republic"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-004",
+      "matchNumber": 4,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "A",
+      "kickoffUtc": "2026-06-19T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Mexico"
+      },
+      "away": {
+        "type": "team",
+        "name": "South Korea"
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-005",
+      "matchNumber": 5,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "A",
+      "kickoffUtc": "2026-06-25T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Mexico"
+      },
+      "away": {
+        "type": "team",
+        "name": "Czech Republic"
+      },
+      "venue": "Estadio Azteca",
+      "city": "Mexico City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-006",
+      "matchNumber": 6,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "A",
+      "kickoffUtc": "2026-06-25T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "South Korea"
+      },
+      "away": {
+        "type": "team",
+        "name": "South Africa"
+      },
+      "venue": "Estadio BBVA",
+      "city": "Monterrey",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-007",
+      "matchNumber": 7,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "B",
+      "kickoffUtc": "2026-06-12T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Canada"
+      },
+      "away": {
+        "type": "team",
+        "name": "Bosnia & Herzegovina"
+      },
+      "venue": "BMO Field",
+      "city": "Toronto",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-008",
+      "matchNumber": 8,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "B",
+      "kickoffUtc": "2026-06-13T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Qatar"
+      },
+      "away": {
+        "type": "team",
+        "name": "Switzerland"
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-009",
+      "matchNumber": 9,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "B",
+      "kickoffUtc": "2026-06-18T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Switzerland"
+      },
+      "away": {
+        "type": "team",
+        "name": "Bosnia & Herzegovina"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-010",
+      "matchNumber": 10,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "B",
+      "kickoffUtc": "2026-06-18T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Canada"
+      },
+      "away": {
+        "type": "team",
+        "name": "Qatar"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-011",
+      "matchNumber": 11,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "B",
+      "kickoffUtc": "2026-06-24T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Canada"
+      },
+      "away": {
+        "type": "team",
+        "name": "Switzerland"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-012",
+      "matchNumber": 12,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "B",
+      "kickoffUtc": "2026-06-24T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Qatar"
+      },
+      "away": {
+        "type": "team",
+        "name": "Bosnia & Herzegovina"
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-013",
+      "matchNumber": 13,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "C",
+      "kickoffUtc": "2026-06-13T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Brazil"
+      },
+      "away": {
+        "type": "team",
+        "name": "Morocco"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-014",
+      "matchNumber": 14,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "C",
+      "kickoffUtc": "2026-06-14T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Haiti"
+      },
+      "away": {
+        "type": "team",
+        "name": "Scotland"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-015",
+      "matchNumber": 15,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "C",
+      "kickoffUtc": "2026-06-19T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Scotland"
+      },
+      "away": {
+        "type": "team",
+        "name": "Morocco"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-016",
+      "matchNumber": 16,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "C",
+      "kickoffUtc": "2026-06-20T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Brazil"
+      },
+      "away": {
+        "type": "team",
+        "name": "Haiti"
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-017",
+      "matchNumber": 17,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "C",
+      "kickoffUtc": "2026-06-24T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Scotland"
+      },
+      "away": {
+        "type": "team",
+        "name": "Brazil"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-018",
+      "matchNumber": 18,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "C",
+      "kickoffUtc": "2026-06-24T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Morocco"
+      },
+      "away": {
+        "type": "team",
+        "name": "Haiti"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-019",
+      "matchNumber": 19,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "D",
+      "kickoffUtc": "2026-06-13T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "United States"
+      },
+      "away": {
+        "type": "team",
+        "name": "Paraguay"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-020",
+      "matchNumber": 20,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "D",
+      "kickoffUtc": "2026-06-13T04:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Australia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Turkey"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-021",
+      "matchNumber": 21,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "D",
+      "kickoffUtc": "2026-06-19T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "United States"
+      },
+      "away": {
+        "type": "team",
+        "name": "Australia"
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-022",
+      "matchNumber": 22,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "D",
+      "kickoffUtc": "2026-06-19T04:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Paraguay"
+      },
+      "away": {
+        "type": "team",
+        "name": "Turkey"
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-023",
+      "matchNumber": 23,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "D",
+      "kickoffUtc": "2026-06-26T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "United States"
+      },
+      "away": {
+        "type": "team",
+        "name": "Turkey"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-024",
+      "matchNumber": 24,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "D",
+      "kickoffUtc": "2026-06-26T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Paraguay"
+      },
+      "away": {
+        "type": "team",
+        "name": "Australia"
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-025",
+      "matchNumber": 25,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "E",
+      "kickoffUtc": "2026-06-14T17:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Germany"
+      },
+      "away": {
+        "type": "team",
+        "name": "Curacao"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-026",
+      "matchNumber": 26,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "E",
+      "kickoffUtc": "2026-06-14T23:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Ivory Coast"
+      },
+      "away": {
+        "type": "team",
+        "name": "Ecuador"
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-027",
+      "matchNumber": 27,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "E",
+      "kickoffUtc": "2026-06-20T20:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Germany"
+      },
+      "away": {
+        "type": "team",
+        "name": "Ivory Coast"
+      },
+      "venue": "BMO Field",
+      "city": "Toronto",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-028",
+      "matchNumber": 28,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "E",
+      "kickoffUtc": "2026-06-21T00:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Ecuador"
+      },
+      "away": {
+        "type": "team",
+        "name": "Curacao"
+      },
+      "venue": "GEHA Field at Arrowhead",
+      "city": "Kansas City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-029",
+      "matchNumber": 29,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "E",
+      "kickoffUtc": "2026-06-25T20:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Ecuador"
+      },
+      "away": {
+        "type": "team",
+        "name": "Germany"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-030",
+      "matchNumber": 30,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "E",
+      "kickoffUtc": "2026-06-25T20:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Curacao"
+      },
+      "away": {
+        "type": "team",
+        "name": "Ivory Coast"
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-031",
+      "matchNumber": 31,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "F",
+      "kickoffUtc": "2026-06-14T20:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Netherlands"
+      },
+      "away": {
+        "type": "team",
+        "name": "Japan"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-032",
+      "matchNumber": 32,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "F",
+      "kickoffUtc": "2026-06-15T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Tunisia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Sweden"
+      },
+      "venue": "Estadio BBVA",
+      "city": "Monterrey",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-033",
+      "matchNumber": 33,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "F",
+      "kickoffUtc": "2026-06-20T17:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Netherlands"
+      },
+      "away": {
+        "type": "team",
+        "name": "Sweden"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-034",
+      "matchNumber": 34,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "F",
+      "kickoffUtc": "2026-06-20T04:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Tunisia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Japan"
+      },
+      "venue": "Estadio BBVA",
+      "city": "Monterrey",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-035",
+      "matchNumber": 35,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "F",
+      "kickoffUtc": "2026-06-25T23:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Tunisia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Netherlands"
+      },
+      "venue": "GEHA Field at Arrowhead",
+      "city": "Kansas City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-036",
+      "matchNumber": 36,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "F",
+      "kickoffUtc": "2026-06-25T23:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Japan"
+      },
+      "away": {
+        "type": "team",
+        "name": "Sweden"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-037",
+      "matchNumber": 37,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "G",
+      "kickoffUtc": "2026-06-15T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Belgium"
+      },
+      "away": {
+        "type": "team",
+        "name": "Egypt"
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-038",
+      "matchNumber": 38,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "G",
+      "kickoffUtc": "2026-06-16T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Iran"
+      },
+      "away": {
+        "type": "team",
+        "name": "New Zealand"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-039",
+      "matchNumber": 39,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "G",
+      "kickoffUtc": "2026-06-21T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Belgium"
+      },
+      "away": {
+        "type": "team",
+        "name": "Iran"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-040",
+      "matchNumber": 40,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "G",
+      "kickoffUtc": "2026-06-22T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "New Zealand"
+      },
+      "away": {
+        "type": "team",
+        "name": "Egypt"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-041",
+      "matchNumber": 41,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "G",
+      "kickoffUtc": "2026-06-27T03:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "New Zealand"
+      },
+      "away": {
+        "type": "team",
+        "name": "Belgium"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-042",
+      "matchNumber": 42,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "G",
+      "kickoffUtc": "2026-06-27T03:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Egypt"
+      },
+      "away": {
+        "type": "team",
+        "name": "Iran"
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-043",
+      "matchNumber": 43,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "H",
+      "kickoffUtc": "2026-06-15T16:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Spain"
+      },
+      "away": {
+        "type": "team",
+        "name": "Cape Verde"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-044",
+      "matchNumber": 44,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "H",
+      "kickoffUtc": "2026-06-15T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Saudi Arabia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Uruguay"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-045",
+      "matchNumber": 45,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "H",
+      "kickoffUtc": "2026-06-21T16:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Spain"
+      },
+      "away": {
+        "type": "team",
+        "name": "Saudi Arabia"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-046",
+      "matchNumber": 46,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "H",
+      "kickoffUtc": "2026-06-21T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Uruguay"
+      },
+      "away": {
+        "type": "team",
+        "name": "Cape Verde"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-047",
+      "matchNumber": 47,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "H",
+      "kickoffUtc": "2026-06-27T00:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Uruguay"
+      },
+      "away": {
+        "type": "team",
+        "name": "Spain"
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-048",
+      "matchNumber": 48,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "H",
+      "kickoffUtc": "2026-06-27T00:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Cape Verde"
+      },
+      "away": {
+        "type": "team",
+        "name": "Saudi Arabia"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-049",
+      "matchNumber": 49,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "I",
+      "kickoffUtc": "2026-06-16T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "France"
+      },
+      "away": {
+        "type": "team",
+        "name": "Senegal"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-050",
+      "matchNumber": 50,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "I",
+      "kickoffUtc": "2026-06-16T22:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Norway"
+      },
+      "away": {
+        "type": "team",
+        "name": "Iraq"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-051",
+      "matchNumber": 51,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "I",
+      "kickoffUtc": "2026-06-22T21:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "France"
+      },
+      "away": {
+        "type": "team",
+        "name": "Iraq"
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-052",
+      "matchNumber": 52,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "I",
+      "kickoffUtc": "2026-06-23T00:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Norway"
+      },
+      "away": {
+        "type": "team",
+        "name": "Senegal"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-053",
+      "matchNumber": 53,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "I",
+      "kickoffUtc": "2026-06-26T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Norway"
+      },
+      "away": {
+        "type": "team",
+        "name": "France"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-054",
+      "matchNumber": 54,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "I",
+      "kickoffUtc": "2026-06-26T19:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Senegal"
+      },
+      "away": {
+        "type": "team",
+        "name": "Iraq"
+      },
+      "venue": "BMO Field",
+      "city": "Toronto",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-055",
+      "matchNumber": 55,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "J",
+      "kickoffUtc": "2026-06-17T01:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Argentina"
+      },
+      "away": {
+        "type": "team",
+        "name": "Algeria"
+      },
+      "venue": "GEHA Field at Arrowhead",
+      "city": "Kansas City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-056",
+      "matchNumber": 56,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "J",
+      "kickoffUtc": "2026-06-16T04:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Austria"
+      },
+      "away": {
+        "type": "team",
+        "name": "Jordan"
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-057",
+      "matchNumber": 57,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "J",
+      "kickoffUtc": "2026-06-22T17:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Argentina"
+      },
+      "away": {
+        "type": "team",
+        "name": "Austria"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-058",
+      "matchNumber": 58,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "J",
+      "kickoffUtc": "2026-06-23T03:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Jordan"
+      },
+      "away": {
+        "type": "team",
+        "name": "Algeria"
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-059",
+      "matchNumber": 59,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "J",
+      "kickoffUtc": "2026-06-28T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Jordan"
+      },
+      "away": {
+        "type": "team",
+        "name": "Argentina"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-060",
+      "matchNumber": 60,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "J",
+      "kickoffUtc": "2026-06-28T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Algeria"
+      },
+      "away": {
+        "type": "team",
+        "name": "Austria"
+      },
+      "venue": "GEHA Field at Arrowhead",
+      "city": "Kansas City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-061",
+      "matchNumber": 61,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "K",
+      "kickoffUtc": "2026-06-17T17:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Portugal"
+      },
+      "away": {
+        "type": "team",
+        "name": "DR Congo"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-062",
+      "matchNumber": 62,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "K",
+      "kickoffUtc": "2026-06-18T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Uzbekistan"
+      },
+      "away": {
+        "type": "team",
+        "name": "Colombia"
+      },
+      "venue": "Estadio Azteca",
+      "city": "Mexico City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-063",
+      "matchNumber": 63,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "K",
+      "kickoffUtc": "2026-06-23T17:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Portugal"
+      },
+      "away": {
+        "type": "team",
+        "name": "Uzbekistan"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-064",
+      "matchNumber": 64,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "K",
+      "kickoffUtc": "2026-06-24T02:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Colombia"
+      },
+      "away": {
+        "type": "team",
+        "name": "DR Congo"
+      },
+      "venue": "Estadio Akron",
+      "city": "Guadalajara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-065",
+      "matchNumber": 65,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "K",
+      "kickoffUtc": "2026-06-27T23:30:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Colombia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Portugal"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-066",
+      "matchNumber": 66,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "K",
+      "kickoffUtc": "2026-06-27T23:30:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Uzbekistan"
+      },
+      "away": {
+        "type": "team",
+        "name": "DR Congo"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-067",
+      "matchNumber": 67,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "L",
+      "kickoffUtc": "2026-06-17T20:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "England"
+      },
+      "away": {
+        "type": "team",
+        "name": "Croatia"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-068",
+      "matchNumber": 68,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "L",
+      "kickoffUtc": "2026-06-17T23:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Ghana"
+      },
+      "away": {
+        "type": "team",
+        "name": "Panama"
+      },
+      "venue": "BMO Field",
+      "city": "Toronto",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-069",
+      "matchNumber": 69,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "L",
+      "kickoffUtc": "2026-06-23T20:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "England"
+      },
+      "away": {
+        "type": "team",
+        "name": "Ghana"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-070",
+      "matchNumber": 70,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "L",
+      "kickoffUtc": "2026-06-23T23:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Panama"
+      },
+      "away": {
+        "type": "team",
+        "name": "Croatia"
+      },
+      "venue": "BMO Field",
+      "city": "Toronto",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-071",
+      "matchNumber": 71,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "L",
+      "kickoffUtc": "2026-06-27T21:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Panama"
+      },
+      "away": {
+        "type": "team",
+        "name": "England"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-072",
+      "matchNumber": 72,
+      "stage": "group",
+      "stageLabel": "Group stage",
+      "group": "L",
+      "kickoffUtc": "2026-06-27T21:00:00.000Z",
+      "home": {
+        "type": "team",
+        "name": "Croatia"
+      },
+      "away": {
+        "type": "team",
+        "name": "Ghana"
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-073",
+      "matchNumber": 73,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-06-28T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-074",
+      "matchNumber": 74,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-06-29T17:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-075",
+      "matchNumber": 75,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-06-29T20:30:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-076",
+      "matchNumber": 76,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-06-30T01:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Estadio BBVA",
+      "city": "Monterrey",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-077",
+      "matchNumber": 77,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-06-30T17:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-078",
+      "matchNumber": 78,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-06-30T21:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-079",
+      "matchNumber": 79,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-01T01:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Estadio Azteca",
+      "city": "Mexico City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-080",
+      "matchNumber": 80,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-01T16:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-081",
+      "matchNumber": 81,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-01T20:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-082",
+      "matchNumber": 82,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-02T00:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-083",
+      "matchNumber": 83,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-02T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-084",
+      "matchNumber": 84,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-02T23:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "BMO Field",
+      "city": "Toronto",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-085",
+      "matchNumber": 85,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-03T03:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-086",
+      "matchNumber": 86,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-03T18:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-087",
+      "matchNumber": 87,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-03T22:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-088",
+      "matchNumber": 88,
+      "stage": "round32",
+      "stageLabel": "Round of 32",
+      "group": null,
+      "kickoffUtc": "2026-07-04T01:30:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "GEHA Field at Arrowhead",
+      "city": "Kansas City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-089",
+      "matchNumber": 89,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-04T17:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "NRG Stadium",
+      "city": "Houston",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-090",
+      "matchNumber": 90,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-04T21:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-091",
+      "matchNumber": 91,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-05T20:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-092",
+      "matchNumber": 92,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-06T00:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Estadio Azteca",
+      "city": "Mexico City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-093",
+      "matchNumber": 93,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-06T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-094",
+      "matchNumber": 94,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-07T00:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-095",
+      "matchNumber": 95,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-07T16:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-096",
+      "matchNumber": 96,
+      "stage": "round16",
+      "stageLabel": "Round of 16",
+      "group": null,
+      "kickoffUtc": "2026-07-07T20:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "BC Place",
+      "city": "Vancouver",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-097",
+      "matchNumber": 97,
+      "stage": "quarter",
+      "stageLabel": "Quarter-finals",
+      "group": null,
+      "kickoffUtc": "2026-07-09T20:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-098",
+      "matchNumber": 98,
+      "stage": "quarter",
+      "stageLabel": "Quarter-finals",
+      "group": null,
+      "kickoffUtc": "2026-07-10T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-099",
+      "matchNumber": 99,
+      "stage": "quarter",
+      "stageLabel": "Quarter-finals",
+      "group": null,
+      "kickoffUtc": "2026-07-11T21:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-100",
+      "matchNumber": 100,
+      "stage": "quarter",
+      "stageLabel": "Quarter-finals",
+      "group": null,
+      "kickoffUtc": "2026-07-12T01:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "GEHA Field at Arrowhead",
+      "city": "Kansas City",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-101",
+      "matchNumber": 101,
+      "stage": "semi",
+      "stageLabel": "Semi-finals",
+      "group": null,
+      "kickoffUtc": "2026-07-14T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-102",
+      "matchNumber": 102,
+      "stage": "semi",
+      "stageLabel": "Semi-finals",
+      "group": null,
+      "kickoffUtc": "2026-07-15T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-103",
+      "matchNumber": 103,
+      "stage": "third",
+      "stageLabel": "Third place",
+      "group": null,
+      "kickoffUtc": "2026-07-18T21:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    },
+    {
+      "id": "wc2026-104",
+      "matchNumber": 104,
+      "stage": "final",
+      "stageLabel": "Final",
+      "group": null,
+      "kickoffUtc": "2026-07-19T19:00:00.000Z",
+      "home": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "away": {
+        "type": "placeholder",
+        "name": "TBD"
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "status": "scheduled",
+      "result": null,
+      "source": {
+        "provider": "worldcupstats.football",
+        "url": "https://worldcupstats.football/schedule/"
+      }
+    }
+  ]
+}
